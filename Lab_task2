@@ -1,0 +1,6 @@
+a=int(input("a= "))
+data = {
+    "number": a,
+    "square": a**2
+}
+print("Kvadratı:",data["square"])
